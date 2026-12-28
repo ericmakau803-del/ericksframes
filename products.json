@@ -1,0 +1,250 @@
+[
+  {
+    "name": "Graduation photo collage",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/01-graduation-photo-collage.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Graduation photo collage"
+  },
+  {
+    "name": "Painted portrait",
+    "price": "KSh 800",
+    "category": "gift",
+    "image": "images/02-painted-portrait.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Painted portrait"
+  },
+  {
+    "name": "Graduation photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/03-graduation-photo-mount.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Graduation photo mount"
+  },
+  {
+    "name": "Personalised keepsake frame",
+    "price": "KSh 800",
+    "category": "gift",
+    "image": "images/04-personalised-keepsake-frame.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Personalised keepsake frame"
+  },
+  {
+    "name": "Posters: wildlife and football",
+    "price": "KSh 800",
+    "category": "poster",
+    "image": "images/05-posters-wildlife-and-football.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Posters: wildlife and football"
+  },
+  {
+    "name": "Posters: art and motorsport",
+    "price": "KSh 800",
+    "category": "poster",
+    "image": "images/06-posters-art-and-motorsport.jpg",
+    "showWholeImage": false,
+    "message": "Hi EricksCraft, I would like to order: Posters: art and motorsport"
+  },
+  {
+    "name": "Teal heart, 3 pieces",
+    "price": "Design sample. KSh 900 for all three",
+    "category": "set",
+    "image": "images/07-teal-heart-3-pieces.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like to order: Teal heart, 3 pieces"
+  },
+  {
+    "name": "Red wine and ships, 3 pieces",
+    "price": "Design sample. KSh 900 for all three",
+    "category": "set",
+    "image": "images/08-red-wine-and-ships-3-pieces.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like to order: Red wine and ships, 3 pieces"
+  },
+  {
+    "name": "Gold and teal landscape, 3 pieces",
+    "price": "Design sample. KSh 900 for all three",
+    "category": "set",
+    "image": "images/09-gold-and-teal-landscape-3-pieces.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like to order: Gold and teal landscape, 3 pieces"
+  },
+  {
+    "name": "Black and gold portrait series",
+    "price": "Design sample. Ask for the price",
+    "category": "poster",
+    "image": "images/10-black-and-gold-portrait-series.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like to order: Black and gold portrait series"
+  },
+  {
+    "name": "Wedding mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/11-wedding-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a wedding mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/12-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/13-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/14-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/15-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/16-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/17-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Graduation mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/18-graduation-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a graduation mount"
+  },
+  {
+    "name": "Wedding mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/19-wedding-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a wedding mount"
+  },
+  {
+    "name": "Couple mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/20-couple-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a couple mount"
+  },
+  {
+    "name": "Couple mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/21-couple-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a couple mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/22-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/23-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Photo mount",
+    "price": "KSh 800",
+    "category": "mount",
+    "image": "images/24-photo-mount.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like a photo mount"
+  },
+  {
+    "name": "Lioness and cub, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/25-lioness-and-cub-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Lioness and cub"
+  },
+  {
+    "name": "Ocean sunset, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/26-ocean-sunset-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Ocean sunset"
+  },
+  {
+    "name": "Palm trees by water, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/27-palm-trees-by-water-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Palm trees by water"
+  },
+  {
+    "name": "Elephant family, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/28-elephant-family-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Elephant family"
+  },
+  {
+    "name": "Peacock sunset, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/29-peacock-sunset-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Peacock sunset"
+  },
+  {
+    "name": "Aeroplane over the city, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/30-aeroplane-over-the-city-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Aeroplane over the city"
+  },
+  {
+    "name": "Fruit crate, A1",
+    "price": "KSh 2,500",
+    "category": "a1",
+    "image": "images/31-fruit-crate-a1.jpg",
+    "showWholeImage": true,
+    "message": "Hi EricksCraft, I would like the A1 piece: Fruit crate"
+  }
+]

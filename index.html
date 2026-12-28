@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>EricksCraft wall art</title>
+<meta name="claude:search" content="A white homepage draft for EricksCraft, a wall art shop. Visitors filter photo mounts, personalised gifts and posters, check sizes and prices, and order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#171717;font:16px/1.55 'Bricolage Grotesque',system-ui,sans-serif}
+main,header,footer{max-width:1040px;margin:auto;padding:0 20px}a{color:inherit}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:18px;padding-bottom:18px;border-bottom:1px solid #e6e6e6}nav a{margin-right:16px;text-decoration:none}
+h1{font-size:clamp(2.2rem,7vw,4.2rem);line-height:1.02;margin:48px 0 12px;max-width:14ch}h2{margin:56px 0 12px}
+.go,button{font:inherit;border:2px solid #171717;background:#fff;color:#171717;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
+.go,button[aria-pressed=true]{background:#171717;color:#fff}.f{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 20px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px}figure{margin:0}figure[hidden]{display:none}
+figure img,.txt>div{width:100%;aspect-ratio:3/4;object-fit:cover;border:6px solid #171717}figcaption{display:grid;gap:2px;margin-top:10px}
+.g img.fit{object-fit:contain;background:#f4f4f4}.txt>div{display:flex;gap:10px;padding:22% 18px}.txt i{flex:1;background:#171717}
+td{padding:10px 40px 10px 0;border-bottom:1px solid #e6e6e6}footer{margin-top:64px;padding-top:24px;padding-bottom:32px;border-top:1px solid #e6e6e6}
+</style></head><body>
+<header><b>EricksCraft</b><nav><a href="#collections">Collections</a><a href="#order">How to order</a><a href="#contact">Contact</a></nav></header>
+<main><h1>Your moments, made into wall art</h1><p>Photo mounts, personalised gifts and posters, sent by parcel to towns across Kenya.</p>
+<a class="go" href="https://wa.me/254112695480?text=Hi%20EricksCraft%2C%20I%20would%20like%20to%20order%20wall%20art" target="_blank" rel="noopener">Order on WhatsApp</a>
+<div class="f" id="collections"><button data-f="all" aria-pressed="true">All</button><button data-f="mount" aria-pressed="false">Photo mounts</button><button data-f="gift" aria-pressed="false">Personalised gifts</button><button data-f="poster" aria-pressed="false">Posters</button><button data-f="set" aria-pressed="false">Split-panel sets</button><button data-f="a1" aria-pressed="false">A1 wall art</button></div><div class="g"></div>
+<h2>Sizes and prices</h2><table><tr><td>A4</td><td>KSh 500</td></tr><tr><td>A3</td><td>KSh 800</td></tr><tr><td>A2</td><td>KSh 1,800</td></tr><tr><td>A1</td><td>KSh 2,500</td></tr><tr><td>3-piece set</td><td>KSh 900</td></tr></table>
+<h2 id="order">How to order</h2><ol><li>Send us your photo or choose a design on WhatsApp.</li><li>Pay a 50% deposit for personal photo orders.</li><li>Pay the balance when your piece is ready.</li><li>We send it by parcel service. We confirm the parcel fee when you order.</li></ol></main>
+<footer id="contact"><b>EricksCraft</b><br>Find us just outside Quickmart.<br>Phone and WhatsApp: <a href="tel:+254112695480">0112 695 480</a></footer>
+<script>
+const g=document.querySelector('.g'),btns=document.querySelectorAll('button');
+const el=(t,p={})=>Object.assign(document.createElement(t),p);
+function filter(k){btns.forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===k));g.querySelectorAll('figure').forEach(f=>f.hidden=k!=='all'&&f.dataset.c!==k)}
+btns.forEach(b=>b.onclick=()=>filter(b.dataset.f));
+fetch('products.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{list.forEach(p=>{
+const f=el('figure'),c=el('figcaption');f.dataset.c=p.category;
+c.append(el('b',{textContent:p.name}),el('span',{textContent:p.price}),el('a',{textContent:'Order on WhatsApp',target:'_blank',rel:'noopener',href:'https://wa.me/254112695480?text='+encodeURIComponent(p.message)}));
+f.append(el('img',{src:p.image,alt:p.name,loading:'lazy',className:p.showWholeImage?'fit':''}),c);g.append(f)});
+filter(document.querySelector('button[aria-pressed=true]').dataset.f)})
+.catch(()=>g.textContent='The pictures could not load. Please order on WhatsApp: 0112 695 480.');
+</script></body></html>
